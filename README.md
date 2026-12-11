@@ -38,3 +38,8 @@ chmod +x NimbusStudioInstallerLinux.sh
 
 ### Uninstall
 To remove Nimbus Studio, run the uninstaller from your application menu or run `nimbusstudio-uninstall` *(Do not run as `root`/`sudo`.)* in your terminal.
+
+---
+
+## License
+This project is licensed under the **BSD 3-Clause License** - see the [LICENSE](LICENSE) file for details.

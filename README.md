@@ -14,9 +14,10 @@ Before running the scripts, make sure you have the following dependencies instal
 ## Nimbus Player
 
 ### Install
-Open a terminal *(Do not run as `root`/`sudo`.)* and run:
-
-    bash <(curl -s https://raw.githubusercontent.com/Torpehdo/Nimbus-for-Linux/main/NimbusPlayerInstallerLinux.sh)
+Download NimbusPlayerInstallerLinux.sh
+Open a terminal on the folder you downloaded it *(Do not run as `root`/`sudo`.)* and run:
+chmod +x NimbusPlayerInstallerLinux.sh
+./NimbusPlayerInstallerLinux.sh
 
 ### Uninstall
 To remove Nimbus Player, run the uninstaller from your application menu or run `nimbus-uninstall` *(Do not run as `root`/`sudo`.)* in your terminal.
@@ -26,9 +27,9 @@ To remove Nimbus Player, run the uninstaller from your application menu or run `
 ## Nimbus Studio
 
 ### Install
-Open a terminal *(Do not run as `root`/`sudo`.)* and run:
-
-    bash <(curl -s https://raw.githubusercontent.com/Torpehdo/Nimbus-for-Linux/main/NimbusStudioInstallerLinux.sh)
+Download NimbusStudioInstallerLinux.sh
+Open a terminal on the folder you downloaded it *(Do not run as `root`/`sudo`.)* and run:
+chmod +x NimbusStudioInstallerLinux.sh
 
 ### Uninstall
 To remove Nimbus Studio, run the uninstaller from your application menu or run `nimbusstudio-uninstall` *(Do not run as `root`/`sudo`.)* in your terminal.

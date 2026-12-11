@@ -14,10 +14,12 @@ Before running the scripts, make sure you have the following dependencies instal
 ## Nimbus Player
 
 ### Install
-Download NimbusPlayerInstallerLinux.sh
-Open a terminal on the folder you downloaded it *(Do not run as `root`/`sudo`.)* and run:
+1. Download `NimbusPlayerInstallerLinux.sh`
+2. Open a terminal on the folder you downloaded it *(Do not run as `root`/`sudo`.)* and run:
+```bash
 chmod +x NimbusPlayerInstallerLinux.sh
 ./NimbusPlayerInstallerLinux.sh
+```
 
 ### Uninstall
 To remove Nimbus Player, run the uninstaller from your application menu or run `nimbus-uninstall` *(Do not run as `root`/`sudo`.)* in your terminal.
@@ -27,9 +29,12 @@ To remove Nimbus Player, run the uninstaller from your application menu or run `
 ## Nimbus Studio
 
 ### Install
-Download NimbusStudioInstallerLinux.sh
-Open a terminal on the folder you downloaded it *(Do not run as `root`/`sudo`.)* and run:
+1. Download `NimbusStudioInstallerLinux.sh`
+2. Open a terminal on the folder you downloaded it *(Do not run as `root`/`sudo`.)* and run:
+```bash
 chmod +x NimbusStudioInstallerLinux.sh
+./NimbusStudioInstallerLinux.sh
+```
 
 ### Uninstall
 To remove Nimbus Studio, run the uninstaller from your application menu or run `nimbusstudio-uninstall` *(Do not run as `root`/`sudo`.)* in your terminal.

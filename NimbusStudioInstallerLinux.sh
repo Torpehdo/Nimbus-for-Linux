@@ -95,6 +95,7 @@ if [ ! -f "$HOME/.nimbuswine/drive_c/users/$USER/Documents/NimbusPlayerInstaller
     rm -rf "$HOME/.nimbuswine"
 else
     rm -f "$HOME/.nimbuswine/drive_c/users/$USER/Documents/NimbusStudioInstaller.exe"
+    rm -rf "$HOME/.nimbuswine/drive_c/users/$USER/AppData/Local/Nimbus/Studio"
 fi
 
 rm -f "$HOME/.local/bin/nimbusstudio-uninstall"
